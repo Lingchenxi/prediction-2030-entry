@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "In 2030, the robot barista will remember my order, my name, and my usual — I'll still walk into the kitchen and forget why.";
+  "In 2030, Grandma's video call will have better lighting than my wedding, and she will still say I look tired.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
